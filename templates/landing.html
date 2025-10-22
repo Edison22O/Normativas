@@ -1,0 +1,76 @@
+{% extends 'base.html' %}
+
+{% block title %}Bienvenido - Normativas{% endblock %}
+
+{% block content %}
+<header class="py-5">
+  <div class="container jumbotron">
+    <div class="row align-items-center">
+      <div class="col-lg-7">
+        <h1 class="display-5">Normativas — Gestión sencilla de tareas</h1>
+        <p class="lead">Diseñada para docentes y estudiantes. Crea grupos, asigna tareas, recoge entregas y califica de forma organizada.</p>
+        <p class="mb-4">Ideal para aulas y cursos: control de entregas, historial de calificaciones y paneles separados por rol.</p>
+        <p>
+          <a href="/accounts/login/" class="btn btn-primary btn-lg me-2">Iniciar sesión</a>
+          <a href="/info/" class="btn btn-outline-secondary btn-lg">Ver características</a>
+        </p>
+        <ul class="mt-3">
+          <li><strong>Roles claros:</strong> Admin (docente) y Usuario (estudiante).</li>
+          <li><strong>Grupos:</strong> los docentes crean grupos y los estudiantes se matriculan.</li>
+        </ul>
+      </div>
+      <div class="col-lg-5 text-center">
+        <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=900&q=80" alt="Ilustración educación" class="img-fluid rounded shadow-sm">
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="py-5">
+  <div class="container main-content-wrap">
+    <section class="row mb-5">
+      <div class="col-md-4">
+        <div class="card h-100">
+          <div class="card-body">
+            <h5 class="card-title">Para docentes</h5>
+            <p class="card-text">Crea grupos, asigna tareas a varios estudiantes a la vez, revisa entregas y asigna notas. Simplifica la gestión académica.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100">
+          <div class="card-body">
+            <h5 class="card-title">Para estudiantes</h5>
+            <p class="card-text">Accede a tus tareas, sube entregas en formato PDF o ZIP, y revisa tus calificaciones desde tu panel.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100">
+          <div class="card-body">
+            <h5 class="card-title">Seguridad</h5>
+            <p class="card-text">Roles y permisos separados; solo los docentes pueden crear y calificar tareas de sus grupos.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="mb-5">
+      <h3>Cómo funciona</h3>
+      <ol>
+        <li>El docente crea un grupo y lo publica.</li>
+        <li>Los estudiantes se matriculan en el grupo desde su panel.</li>
+        <li>El docente crea una tarea y la asigna al grupo.</li>
+        <li>Cada estudiante sube su entrega individualmente y el docente revisa y califica.</li>
+      </ol>
+    </section>
+
+    <section class="text-center">
+      <h4>¿Listo para empezar?</h4>
+      <p>Regístrate o pide a tu docente que te entregue las credenciales.</p>
+      <a href="/accounts/login/" class="btn btn-primary btn-lg">Ingresar</a>
+    </section>
+  </div>
+</main>
+
+{% endblock %}

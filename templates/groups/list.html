@@ -1,0 +1,14 @@
+<!doctype html>
+<html>
+  <head><meta charset="utf-8"><title>Grupos</title></head>
+  <body>
+    <h1>Grupos disponibles</h1>
+    <ul>
+      {% for group in object_list %}
+      <li>{{ group.name }} - <a href="{% url 'groups:join' group.pk %}">Matricularse</a></li>
+      {% empty %}
+      <li>No hay grupos</li>
+      {% endfor %}
+    </ul>
+  </body>
+</html>
